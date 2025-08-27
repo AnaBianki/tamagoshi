@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Tamagotchi Virtual</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="tamagotchi-container">
+        <h1>Meu Tamagotchi Virtual</h1>
+
+        <div class="tamagotchi-display">
+            <div id="pet-mood" class="pet-mood">😊</div> <!-- Mood indicator -->
+            <div id="pet-image" class="pet-image">🤰</div> <!-- Pet image/emoji -->
+            <p id="pet-name" class="pet-name">Barriga</p>
+        </div>
+
+        <div class="status-panel">
+            <div class="status-item">
+                <span class="status-icon">🍔</span> Fome: <span id="status-hunger" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">😊</span> Felicidade: <span id="status-happiness" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">⚡</span> Energia: <span id="status-energy" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">🧼</span> Higiene: <span id="status-cleanliness" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">🎂</span> Idade: <span id="status-age" class="status-value">0 dias</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">❤️</span> Saúde: <span id="status-health" class="status-value">100%</span>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button id="action-feed" class="action-button">🍔 Alimentar</button>
+            <button id="action-play" class="action-button">⚽ Brincar</button>
+            <button id="action-sleep" class="action-button">😴 Dormir</button>
+            <button id="action-clean" class="action-button">🧼 Limpar</button>
+        </div>
+
+
+        <div class="game-controls">
+            <button id="save-game-btn" class="game-button secondary">Salvar Jogo</button>
+            <button id="load-game-btn" class="game-button secondary">Carregar Jogo</button>
+            <button id="reset-game-btn" class="game-button danger">Reiniciar Jogo</button>
+        </div>
+
+        <!-- Modal de escolha de comida -->
+        <div id="food-choice-modal" class="modal">
+            <div class="modal-content">
+                <p>Escolha uma comida:</p>
+                <button id="food1-btn" class="action-button">🥕 Cenoura</button>
+                <button id="food2-btn" class="action-button">🍝 Macarrão</button>
+            </div>
+        </div>
+
+        <!-- Modal de escolha de brincadeira -->
+        <div id="play-choice-modal" class="modal">
+            <div class="modal-content">
+                <p>Escolha uma brincadeira:</p>
+                <button id="play-instrument-btn" class="action-button">🎸 Tocar Instrumento</button>
+                <button id="play-puzzle-btn" class="action-button">🧩 Game</button>
+                <div id="puzzle-area" style="display:none; margin-top:15px;"></div>
+            </div>
+        </div>
+
+        <!-- Modal de escolha de dormir -->
+        <div id="sleep-choice-modal" class="modal">
+            <div class="modal-content">
+                <p>Como você quer colocar o pet para dormir?</p>
+                <button id="sleep-story-btn" class="action-button">📖 Contar história</button>
+                <button id="sleep-goodnight-btn" class="action-button">🌙 Dar boa noite</button>
+            </div>
+        </div>
+
+        <div id="message-box" class="modal">
+            <div class="modal-content">
+                <p id="message-text"></p>
+                <button id="close-message-btn" class="action-button">OK</button>
+            </div>
+        </div>
+
+        <!-- Modal de escolha de limpeza -->
+        <div id="clean-choice-modal" class="modal">
+            <div class="modal-content">
+                <p>Como você quer limpar o pet?</p>
+                <button id="clean-hot-btn" class="action-button">💧 Água quente</button>
+                <button id="clean-cold-btn" class="action-button">❄️ Água fria</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
